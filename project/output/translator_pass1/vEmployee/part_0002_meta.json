@@ -1,0 +1,18 @@
+{
+  "citations": [
+    "SELECT > Notes",
+    "JOIN > Notes",
+    "Operators > Examples",
+    "JOIN > Examples",
+    "JOIN > Join types and semantics > LATERAL JOIN",
+    "SELECT > Examples",
+    "JOIN > Join types and semantics > LEFT SEMI JOIN",
+    "JOIN > Translator guidance (LLM-facing)"
+  ],
+  "todos": [],
+  "notes": [
+    "conservative",
+    "phase4-pass1"
+  ],
+  "retrieval_weak": false
+}

@@ -1,0 +1,1169 @@
+{
+  "chunks": {
+    "7c6905cc602efe4323074f8ba0aaa4d9dd65ec9b": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "dcb26fc52b03cf03ebdf882587e9c299ec6967b6",
+      "dim": 3072
+    },
+    "84f52895e4d9589cdbec0977947b7f9c6e183bfe": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "117f67cd3670e07047da46a3aa440009244adea5",
+      "dim": 3072
+    },
+    "58a2ea8d0d5068cbe3a9f54622d35c5a42ee29c4": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "150bdb0dc4b1438e6f218b62d931da2135221ffc",
+      "dim": 3072
+    },
+    "1ad22310d690188561df963a05e8d26d4c1313ec": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "70bb168eafab39c97f5b454cc9d7120824ce1d08",
+      "dim": 3072
+    },
+    "48b3d07d4df6bb80a5e0a105cbb82c3a524b7d65": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "f941ed31e189ecf025c7e1894633b4a7db928e69",
+      "dim": 3072
+    },
+    "613c2069f9d9a1b2a36b02721395c20af518fba8": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "bd6ccf562f73ab0028bf816b229a7fe8b4ec1fe3",
+      "dim": 3072
+    },
+    "bced11bf7d5ebbfce0eb67eb656c6d5b24fdbe4d": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "dc209dc420e31694db8de3b85ba8d00864b57702",
+      "dim": 3072
+    },
+    "06a801e04a692fac8ee7a5b7d3a7678dc6cbf306": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "6165e9789c40070de99229f2719de33dd74284e1",
+      "dim": 3072
+    },
+    "574fa22430cf02ae6b4f95ab4cc30542d6a42947": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "f52a8433ef9440066591c637f34d60754131c4b8",
+      "dim": 3072
+    },
+    "e23d04501ba9feda329ff47699ce31c439719fc8": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "9d7d763e80371d31e92bcdc8192cf315932731cb",
+      "dim": 3072
+    },
+    "884b417185b14a3392d9baddf6fc2ab0514fc60c": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "e8d6ef172644c780d2651c78bd36207b148b733b",
+      "dim": 3072
+    },
+    "c7b17e3dbffd61a5c37070bb3f9fa864c30f614e": {
+      "doc_id": "commands/AGGREGATE.md",
+      "sha1": "c134c2a00f9e59f0cf9dc5f7a608fc03c687c57c",
+      "dim": 3072
+    },
+    "863905d2532afc0b2b6d3addac2457074e1fb558": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "3576db035177a4b9735d987d308b18eb2d3e330f",
+      "dim": 3072
+    },
+    "4bf87a432f8fce0a83141f934f01e6331c46b269": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "963e3e9ecaa908b0aa57843305fdd6c4bbf38eeb",
+      "dim": 3072
+    },
+    "e150766dc0c9b889f51de496a180d302bc74248a": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "0ea7d83abf09a800854fd6342443f239561e9729",
+      "dim": 3072
+    },
+    "96f888aafc8ec7c7f39237b40a2f3063db884252": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "b9f235dce5409d79028e27537d41697005c3758d",
+      "dim": 3072
+    },
+    "cc7f8330df8ddb88bb7785d80f0dcfc3b20a87b6": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "0223e258df3963be5491021051c970d5706b8d3e",
+      "dim": 3072
+    },
+    "9465626fe7724b4c883d06b2563a95eeb55f3bc9": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "8b9c3f0fe674eb1dd56244d39ce5c329d3173aa6",
+      "dim": 3072
+    },
+    "ca2069c4d7364854881a1195a751bf6cee646e32": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "ef87d051181faf3b94d28697dad527f10897d639",
+      "dim": 3072
+    },
+    "8fdf90201ab75967b1508eb2b946107981935595": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "63c2c0f9eb3d532574d710daeb6d1f23e0348b30",
+      "dim": 3072
+    },
+    "6246dbd7510017c1269a7ab28aaf492961359c92": {
+      "doc_id": "datatypes/Data Type Conversion.md",
+      "sha1": "58e2f3d29af57c962a5ba9cb599f37418aa75cc7",
+      "dim": 3072
+    },
+    "048751c5d3e97ffa34d6f978277dfb31ab489713": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "c0ed356378f1845d3295990a30aa067220beda3c",
+      "dim": 3072
+    },
+    "b4948a2e60d40f0dd3bcbde496e9819a704dbea0": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "778e93656befc60e51ce1ce4a565b3901f2f3cfe",
+      "dim": 3072
+    },
+    "1bb8bddbed335e0e8d33dc76de60844017e9e77a": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "395bee5e7864fb8d19adf62510f5ef3aa56b2dc4",
+      "dim": 3072
+    },
+    "e3d2cda0ed792f29cf1ba773e3a4c31e82afee71": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "17b1c0f2dd496e000c1328cbc18e685f52981046",
+      "dim": 3072
+    },
+    "f22d36454568ebe0b44f73c28b253bee8a5f0aa6": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "9b951f60b0fba3a347a3e08fddd765133deb2347",
+      "dim": 3072
+    },
+    "5235a74c69ba1879a9e3031300b5e5c2c1eabcdd": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "ef6ddbf389930e3ca50db03337219d7262b21fc3",
+      "dim": 3072
+    },
+    "9087b592d63b04a8af93247258bbaf5be2e43009": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "bada4301fb40b05ffac875959d9a4e50451ec240",
+      "dim": 3072
+    },
+    "55f92a7bc3566370a88b8e5c7766d64aea5141c2": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "df348b2e0429947d36358d5c10ebc234c06934a7",
+      "dim": 3072
+    },
+    "49d57aeddae6fe9b1d3148e4b8de648159c241e2": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "39c3e2ddc8ae1ae5f9d1d230dfb9df5dbac044b1",
+      "dim": 3072
+    },
+    "a99c42c0d54191581b60caf576c383140d357598": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "a8e8a8abcf4b2902b9948bf3029dd70ed7049621",
+      "dim": 3072
+    },
+    "bba35172dfbe9eb7e193dd3ea0aa466b9ab8bbba": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "8ed6d92288c41ecb4356e5c72ab9c257f1346257",
+      "dim": 3072
+    },
+    "d6a7d3a7c06665cc5c148c49a3e3d7fd765b9887": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "06b9a55fbfad81382ce00a251ebef26014fb2be8",
+      "dim": 3072
+    },
+    "52bda1927abf1b84b492cc4965b9b103ef323109": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "fada755f02337a22887589e4be870b1cb20bc817",
+      "dim": 3072
+    },
+    "365acc992a481b4a43fbf8bfa121b8adf6fbbf7e": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "b7724c6a088c117b67b25fd0a92b4d20332cd221",
+      "dim": 3072
+    },
+    "46715e7109d7ebc031e20a09d98bdf0296059a85": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "38eb12ef0c7349650218f823a40dc860bbeb8142",
+      "dim": 3072
+    },
+    "4825b9d55fb9c82380fabe38e172ad7fc9e3343f": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "469b29e94c97fddf447f17d38bd9f9e3a971eb63",
+      "dim": 3072
+    },
+    "3bdc0c56660c1aead83e5f3f06950948170c6d4c": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "fd452e66d6eb560032feca7ac057bf7195323883",
+      "dim": 3072
+    },
+    "c018b014b316702674b14d675b5f7e118e5d96ae": {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "sha1": "a6dc6ac44446ecd6fba6408c3b96f041833162c4",
+      "dim": 3072
+    },
+    "4e664f019c7d6f7128561912d4d033d23f2a2182": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "8e9db7e19144b274addbe07b78dd92427e6c62d6",
+      "dim": 3072
+    },
+    "032eafd6bbd99f9e67c3a5169da832b7306829fe": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "f578d213058fd73bdbd54c7a817ae9b0369c3043",
+      "dim": 3072
+    },
+    "df1583db8d3da52fc7cf30c18fb66b09b56328c1": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "23cf91bd18f223189705a6bd6d0de8ec3f1800d0",
+      "dim": 3072
+    },
+    "62e562362452a0008265559e2c111c94e20d2907": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "f1b901f3960765dc167c28f9705190532aa3e9fc",
+      "dim": 3072
+    },
+    "d89eccd28fcfc60b767dd740a78175e5dc96a08f": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "66d21b85fa16a4764e867faf30a0c262b1bd8547",
+      "dim": 3072
+    },
+    "d1c65df3ec458d184b1dfa9f79e9ad2c3f54e441": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "90dd96b579e4d43eed8fe7638b08d97a5388d70a",
+      "dim": 3072
+    },
+    "68c14e3aa64ec1c7140013ab55bef9ef9e581820": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "ff5f85dd7d0c5744e3e4c0b335320ef0ebb1a1b0",
+      "dim": 3072
+    },
+    "cf00e512a73c96a009c8445af2ad9c20fdeea54b": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "f3996123241b8ad22e41a08ec544a4aa62b9ff67",
+      "dim": 3072
+    },
+    "64b0ba16f73957e862034d99cf673fb6f9102b79": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "5856d915fe0412ae1c6c280080032adae8b3aa10",
+      "dim": 3072
+    },
+    "044336d68547e05faeb99c1402cc042dc176832c": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "465ed251eda0cfed75f8381ecf28be667b07bd15",
+      "dim": 3072
+    },
+    "be89e2511d72406437a4afd15036d93296b4b0fd": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "c86fd8e6344561f1abbbdef521e2ef9e6389520c",
+      "dim": 3072
+    },
+    "02a912832d3a3ee2068a306b28e52e3ac88b1925": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "d2294ad48501a5775bea25c78a8327a34e045238",
+      "dim": 3072
+    },
+    "7f7a695c291b440a3af04e1c4529361c0e996540": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "37948a7688a8ee67b34625bf7e1ccf162788293d",
+      "dim": 3072
+    },
+    "5a19aa4c7ba2085f30790ac3c570f0bcfb59d02b": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "f3e5096803db5c4fff73b02e74c619d1850a5c9d",
+      "dim": 3072
+    },
+    "0bb63e5f886477a989df6fd7846c3c445e807ff6": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "a4cf01d41c84f559882e272b8b2136eb1583e2e6",
+      "dim": 3072
+    },
+    "63fc7c9645aedd43f7e1acf149c0b6ff48d08b71": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "6a5068c556928d82b2d343859359eb3508a9552a",
+      "dim": 3072
+    },
+    "206cd4c033ff8a9aea551f2fd0fa53e509d82c2a": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "375b029e30971671d475744175936d3bcf9a9122",
+      "dim": 3072
+    },
+    "0bba577b04ba13cfd11c8816076a31ff8b2ab999": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "a98d68131b753343f2e0bd475d51e1aab392805b",
+      "dim": 3072
+    },
+    "45eced4074e646f79c819a70d8744ce8c5897b77": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "94223a22969a7f94fe16c9066b8275febc4824f0",
+      "dim": 3072
+    },
+    "f0cc519dd911f5de91e247b7648b14b1f9c8f672": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "72efba2688483d0bf405379083c481ca638fe42e",
+      "dim": 3072
+    },
+    "7a340ab911781a7307d90cc93d34911af733c7e2": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "d1b8b5121fdbbb56a2096aae9206f45c59a11450",
+      "dim": 3072
+    },
+    "02f220bff60201ead366d88481e030c2972796a3": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "10cb6e9d8263c4f60a06658a83fe547c60eb57a3",
+      "dim": 3072
+    },
+    "94db1fb519f1bdc9c41b736b99877206fb60af7e": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "630364350af315b3e99fae1820e95fb6094cbbcf",
+      "dim": 3072
+    },
+    "fdeb000b440fe898d68e2f36fc969f65f725dad2": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "2b6602bf517468a050f74848cccdf2320c9c01bb",
+      "dim": 3072
+    },
+    "07e52b9cbd275664b0e1e4491fa7835e701305a7": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "c3f521d6616120753cdd611bfb03fc940bf2dba3",
+      "dim": 3072
+    },
+    "4e8c540213052378093b96fdde1ced92ddf9a45b": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "df375430d97ed3cd40736940c5e6cf0c55411f25",
+      "dim": 3072
+    },
+    "7e116bf716202c00fddb92ae4a99cb56a107d0ef": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "edf02cebeb898aec6fd8484a32ecb53924a05d76",
+      "dim": 3072
+    },
+    "24066f264d07dfeb086938da9ece63afc7914451": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "a45e7b5e5cebd1f41f0e4fd603d750a4d6829a12",
+      "dim": 3072
+    },
+    "0e093de76273d8f4b116fd9611f7348caabdd486": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "9851b116538b2d4e17fe471ed90c673164b93b98",
+      "dim": 3072
+    },
+    "de5b243834870088608f7230f984746a4b3ae5c8": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "1716761de376be2e12878ad00f039e2d12e5bdec",
+      "dim": 3072
+    },
+    "7df1838b6d6860fade4024818184a5b7d39801ce": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "c0defd0e12aaa0a052c5cd37852b9dfd5f87ee0a",
+      "dim": 3072
+    },
+    "c106d5e3721c53a69db4fff40127089b6a9a4cc5": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "20f9fea1cc5c0059e72b83b3ac29fba714ce74a2",
+      "dim": 3072
+    },
+    "beff10a5bf2e8cf99739a9faaa41abefbe63f7ca": {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "sha1": "e28e9fb8a70ee29f0655dbc67aeede1629b45662",
+      "dim": 3072
+    },
+    "5ebf1fa374ce86e09a8d94deae00c8dcfddb15b4": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "99c156d7c45d7998b51d52f3caecea4d25632185",
+      "dim": 3072
+    },
+    "5679cd77a6697a525c172fd30d53f4dfa92a74df": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "d229a2ff64b45fa4310489b380ab6782939d22cf",
+      "dim": 3072
+    },
+    "7c93c7d5d36144675fa9e768289d52b18aac4e30": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "94786a90527c10ad0302944a76e9d82c09f061e0",
+      "dim": 3072
+    },
+    "a6369c265ae9b3bb02c59f463a793897b9bc912a": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "8a4a95e5dd6ebfbd67dd5e6452f32a1f7c8a392c",
+      "dim": 3072
+    },
+    "aa0560011d0865bc421978a6eb5e22ab47172825": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "a43e9b81b791793b2fca43e60c9dca21cf18219f",
+      "dim": 3072
+    },
+    "8eeb2a0f577dfee98b2fda8adfa4ae0a469cd775": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "255a05816238f86ae3653de815f2143329f2cc02",
+      "dim": 3072
+    },
+    "c024741a1c48e06590d789fef96d076796f867d2": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "8d86af35e88234eecb12a09ec1f57fbd2d20a141",
+      "dim": 3072
+    },
+    "a57e0ae6315d6c050c99734a770f5c3c63c22e44": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "6b3c3c051a3477f7d9a08021447e3e4a5cdba00c",
+      "dim": 3072
+    },
+    "a530e619764017b32b4ae25db2c2398487fba1f3": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "3ae860e0686392e704df9ab27535b33347170efb",
+      "dim": 3072
+    },
+    "61fedae7c1a4bcf6ee1ac398581dd0f754a391dd": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "bcc3c7716d003ea35cbec10b36d9e32e0da647e5",
+      "dim": 3072
+    },
+    "410b3293046fcb5284c5f302494bb07dbe997e68": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "45a25f4cda91dedbb906232a1bb70b021b357b7e",
+      "dim": 3072
+    },
+    "32ba333ca3dcb6b1a129f66b64d141d8fe980cd3": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "b4fd0fbfe0e88c38c026952eee97e7fa6faa7843",
+      "dim": 3072
+    },
+    "78346ef8af54fe69e784e7f492c429bd2d9c9836": {
+      "doc_id": "datatypes/Date and Time Data Types.md",
+      "sha1": "ef00ea4e43e9f5bb2d9c98bac5e31797ef368dd1",
+      "dim": 3072
+    },
+    "4e72c1465de5c3c2f6c72e247e42c83db6b05079": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "97fc89fe2af22bae604abe917bb7254322e31f0c",
+      "dim": 3072
+    },
+    "899a46a38549baa2c5105ec99f246ab33f22a595": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "b913d599c894d1964fc3d76c827995729d7cd67b",
+      "dim": 3072
+    },
+    "74b00de151cb99199dd24e5b0b0b0f3579eb3ee0": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "f87cae17b8786166f4d37ec37b1e009da3eee871",
+      "dim": 3072
+    },
+    "867e4d21c216e25d88b2da69688c01ee42bd363f": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "b9452fbb01a67f5b341a49b9a71a2658922d9c73",
+      "dim": 3072
+    },
+    "59e1fc90baebc604ab7ad5adb52fd64956f6a558": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "95fd6fb3808c6ea11d17aa5c232249284dedb86d",
+      "dim": 3072
+    },
+    "4d9757201111bb2620544a2d5195a16020b5551a": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "3642bf2686ad0a8012b59dcbf32b42e9034adbf9",
+      "dim": 3072
+    },
+    "4086d2c91e3e365f721325d182dac7a02a675076": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "1bd406286ebc8148fcbf767f1703635e8f73aee5",
+      "dim": 3072
+    },
+    "c4144c30f4f76f8c06c0814ae5ec72076bbbed88": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "3780df8c13bee177362b7242198f1d7baea80a07",
+      "dim": 3072
+    },
+    "c278b8374522f0872ab2db9c3cd968416e71edb0": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "c2a187e56a3ac54b0550ed6b5897e1476585d6bb",
+      "dim": 3072
+    },
+    "a894e1eb8211a009637808eff69abe51d3d8fe49": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "8ca909bd415e79757818db35418c440eebf433c9",
+      "dim": 3072
+    },
+    "5b6f104d6abf43da6b991707f98b2205145f90e7": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "6f4b35a2c009c04aec24ad7253b094da020dbbb3",
+      "dim": 3072
+    },
+    "b6eed8932575bcb8ef1ef23795d8563f8d95b5cf": {
+      "doc_id": "commands/GROUP.md",
+      "sha1": "2ccb4dec6e3832da215aadd4456904c682d0729b",
+      "dim": 3072
+    },
+    "aefab45a710434a975b82d4295f18c888d97dd44": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "9aa670a7bca463b37dcc44f64c637a2a659b34f1",
+      "dim": 3072
+    },
+    "59ef2034bdd3bd66f0ff8238d3b8aa7ca86004b6": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "44f0b1b9f6783372478d0522b2b7632139bdcfd4",
+      "dim": 3072
+    },
+    "e37b0d79e60dfd217615d0875135a1f6859789fa": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "ffbe187ea36b2fb3a6d2022d807cbd8b7dcb11dc",
+      "dim": 3072
+    },
+    "cd971c1728941350c04e53e2c5904eace1b3c268": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "4cf6c65cfd73b271a4b2302761e37c5e0ab7b468",
+      "dim": 3072
+    },
+    "627f31f487a3a9bfc410841e9929799bc01b9adf": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "3aafa93afd68e5e82593730689a7249022b165cd",
+      "dim": 3072
+    },
+    "563e1fd30104de39d78ed3fd2d684956e9652247": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "0f4e1cbce17d41214f8ad5b93f3961ed63bd0b1d",
+      "dim": 3072
+    },
+    "78075d861c3368ebc2c1ebc6778fefe24d66d40e": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "64130d607aa225a25c233d4857774d9844efa6bc",
+      "dim": 3072
+    },
+    "cccc582e9273f74c6edc1e671b267bed56644860": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "9eccbb176e8e53d2dd2012b3f5e9ad6ac9289cef",
+      "dim": 3072
+    },
+    "68ef25e63f958c60c5cdd8f6a9afec09793bfbf2": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "f77acecb75121b8940ee34f18160758c4bf1a6d9",
+      "dim": 3072
+    },
+    "43b98df9591fb5ccd2b854d0c54ae9005bf11aea": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "8fa55748ed055e85fa37876a5ed33d717a1d937d",
+      "dim": 3072
+    },
+    "8c8c58ded097180d8ab8ec8c10775fdd729a7c8d": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "848f2ddfc7069f83cb48b7464ffde37bebb12518",
+      "dim": 3072
+    },
+    "7ab37aa48a7568b519d304152144ca010bba7a65": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "e5cf59c3abab08c5e6bcabb7ddcf757dd41f1df5",
+      "dim": 3072
+    },
+    "afe852f49597fd321288a61ab294aad9bc9d67d9": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "d1d594a01f922fbdd5909ef5f7bd35c6515fabb3",
+      "dim": 3072
+    },
+    "178f4dc2573cd6098c8d55a1cda344bc4a12b5f4": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "215014611b9e900db1dac132cb2ce8a9b3886069",
+      "dim": 3072
+    },
+    "b9c6beed5f5dc40b2a63564b400b3a09a96297b1": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "c01bd325b4b05358278c00c9c375ffcba269cdd2",
+      "dim": 3072
+    },
+    "7591ccd84d0b63159735d69943bdb8f68761c888": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "079c4000d9637e4f8be1179b809d640edb6d2ffb",
+      "dim": 3072
+    },
+    "cc700121d04c8c029a1a19874454801cc3b2e50e": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "408a84e5bc0650c02413a3e91cfead31efad89fe",
+      "dim": 3072
+    },
+    "5206489adcbb94d18b9f0691e7104c4db7be7d18": {
+      "doc_id": "commands/JOIN.md",
+      "sha1": "4a88b8f628de7dee92ff0a55e7630552a02ec684",
+      "dim": 3072
+    },
+    "4165486f54955860574467d38ded8cfb0b78f19b": {
+      "doc_id": "datatypes/Logical Data Types.md",
+      "sha1": "15a8204d0b972333a9361bf67ce246a648a46e35",
+      "dim": 3072
+    },
+    "210149186ef80c8216ca326f3286e737adfcad2b": {
+      "doc_id": "datatypes/Logical Data Types.md",
+      "sha1": "f6e576658c7eaca7a54bd1cfb46b1b7949556cb2",
+      "dim": 3072
+    },
+    "7c0ba7c4a7fd6d183cdad8c2c925287f0ebe5bd4": {
+      "doc_id": "datatypes/Logical Data Types.md",
+      "sha1": "15024cc1e6b7e8f5dd9c5eba0f722e049b006534",
+      "dim": 3072
+    },
+    "753a5b8c0bd9e311e87b710571259ea279acab65": {
+      "doc_id": "datatypes/Logical Data Types.md",
+      "sha1": "2d27a667cf00ea3bbdf2bc2018450ad57fd83efd",
+      "dim": 3072
+    },
+    "36983968756397758f953e4f3372ebc5a385edd5": {
+      "doc_id": "datatypes/Logical Data Types.md",
+      "sha1": "8dbeb45d8c4b71eb53e06f36652c9b31efa27486",
+      "dim": 3072
+    },
+    "a4748702fc540399770b06635d64ca38065e65f6": {
+      "doc_id": "datatypes/Logical Data Types.md",
+      "sha1": "2de1e19b267fc2df811ce0d420b1a81657cf4528",
+      "dim": 3072
+    },
+    "201f5afb3b5292e45bae1d183c42ecf47d8ea28c": {
+      "doc_id": "datatypes/Logical Data Types.md",
+      "sha1": "867bb8df60b975d0c0841e0ffb61dc8b9ff49277",
+      "dim": 3072
+    },
+    "bc56dbb54156dd17e58a629767a76e7b5edfe6ad": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "376e6b997a12789a84086c6a3dd047014302fd10",
+      "dim": 3072
+    },
+    "4deed5995f34da552cf0f0cb94c5389ebdb2616d": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "42aa4bec48870a8972f8842d728e8043aea7d2b3",
+      "dim": 3072
+    },
+    "6361e1aacf9738cffe1397378ee2ebd316fc34f6": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "3a6cd9b7b9e6f55fc513c0de636a0e01889406d2",
+      "dim": 3072
+    },
+    "72b2f3e4f90bbdfa52961216eb5a51e899f4b6c5": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "d4a1d7f7b0d9ce45f1ac357c14096da64085c695",
+      "dim": 3072
+    },
+    "b1d7224f7c4200d1f097b1fb40fc629208c2922b": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "8cbc092c961eca73287c5919fba2e01697f5b954",
+      "dim": 3072
+    },
+    "d459615e7bf5c42ccecfe2754e847255821c470e": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "fe61dfd9d25af1d26d5ee158e3ec4c92ca093c04",
+      "dim": 3072
+    },
+    "909602206a1935da30025ba3c7a2ec36544fcecf": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "4d98bfee7b1516e52ce368205a6f70367a4f86e2",
+      "dim": 3072
+    },
+    "78ae66a4d46261becb86e9ecac992c2949d73196": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "2ada91b9d55019bc4ded25718caedb97f3fa63d2",
+      "dim": 3072
+    },
+    "f674ea86a5175cb01c0e4cdec8aa8c71ef2af38b": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "15f86beb2bcfdad96d49bc1f353ba0252138c075",
+      "dim": 3072
+    },
+    "f31af95ccbdda6d37a8cba932e5763a21c4a2f88": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "bb1d6bb69a282b07c70a0300d4981cb6579cbbbe",
+      "dim": 3072
+    },
+    "eb5461e6ad78a4827badfabb02218232a97c4b98": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "3c61241c80d7c195862044cef3e2f32bb69e9aca",
+      "dim": 3072
+    },
+    "68b62f4398ac926c16704c614bdd58b168b5b227": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "c92ac23f4b3a7bdfa272cdf9438df2169d4a2c9e",
+      "dim": 3072
+    },
+    "4e7ea78fd53a5199912e64b5d12fe81cd4e0d6bd": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "d0b488cd674ff22b85fb95a1a5afb586467e0073",
+      "dim": 3072
+    },
+    "4f25fb9a8ad349e34895e487849ec820d9103223": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "5a2076db9212f58f6176dc3a9605b973433e8b04",
+      "dim": 3072
+    },
+    "2dd6aa8114d48216a6d2c765b8ec3c9e9881d867": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "a47dabaf402ed13c6cc991f5eead5f247b76477d",
+      "dim": 3072
+    },
+    "a284d443e0f697847e588d9786a149817ed451cf": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "3db0ccfd665f52c1812d79fed166daa459932aab",
+      "dim": 3072
+    },
+    "357e5b45606811367e4e067be32721bc5e65a22a": {
+      "doc_id": "datatypes/Numeric Data Types.md",
+      "sha1": "0e9c8e22b8e386367b183a206fbbda77f6c1681a",
+      "dim": 3072
+    },
+    "4f51fa4782274aa4cc930c4cf16c067badb2211b": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "434a60b29bb2586ff3adfc6a372f098f44c506e6",
+      "dim": 3072
+    },
+    "6958fc4fdb8f630e3c0c3678e0c4aa0d395eabcf": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "4ce28b818e34792e000dc984d4c1ba8e5b8efb20",
+      "dim": 3072
+    },
+    "a12e07053facd47826913e5af45b32263ed54158": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "0e2cd8c4063776663c86faff2475b88f87db9f3a",
+      "dim": 3072
+    },
+    "1ceebb3636de0ae920cd21c61664be03b70d7f48": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "2ab961a1038bd1408fcfeba556858f99b5e7b691",
+      "dim": 3072
+    },
+    "ac9bf4009644357dea03937ebaa36438a34aab0b": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "79c23eaeff0b5ffde23c020985fa0b3d94d8b07c",
+      "dim": 3072
+    },
+    "1e8f6adce2086a149fe5e8808c319104c3540aa8": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "34f06d8e7d8011d41f0b96a207788acb6d7ce6ed",
+      "dim": 3072
+    },
+    "879a67c1c4b0f1fd9a05380dfafe3fa3e982258e": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "ad71033b9cfc86b1cb3eced27aeec9e91c6c2565",
+      "dim": 3072
+    },
+    "bb62148c94cad9d2e7d5a07f5a8c8c8957c4eab6": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "e8ca1f1cc23c7c91f64036cc7690f822109280ba",
+      "dim": 3072
+    },
+    "43a29c4c60c4d2f54c1846b85ba65c1b326d2e02": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "c87aa3ba01de7634286f231bcca72b03a98f0909",
+      "dim": 3072
+    },
+    "065fcb35d0ff093ac2775528f384b85a6c987ddb": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "8c03c627e9d7aa9a37008c7ee96c5569f656386d",
+      "dim": 3072
+    },
+    "cfed76d2e95202f4aaff4c0a2c3c8132e0ac30ba": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "562605cab671b25e3b62d9f9cd99b5b79cc21b36",
+      "dim": 3072
+    },
+    "be8f2dfb9d5408375a7820cf1a366b8fcc06f95e": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "6df062cfd0c5c23668bfd0cd009204935e107db8",
+      "dim": 3072
+    },
+    "995b3eea1cf22645c243c210abccc42c4845a055": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "33f2f9234e09901a93778cb8f857abe656d0376e",
+      "dim": 3072
+    },
+    "8c3693fa15bf27cbfcbb7129677a9d0e4134f866": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "e3a66679450a587f44290b7e54c13a0f503d14be",
+      "dim": 3072
+    },
+    "7c9ab6fe5fbb1bc105c36926ec7889c990886a30": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "3101ad53a43a6da1e226076e2869ff1455e4280e",
+      "dim": 3072
+    },
+    "b08899716c93071273eca3b0bdc51a3ba2307431": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "9ea0d89c87f97e3cc279ef9957fd3cdfbc18cb57",
+      "dim": 3072
+    },
+    "45e28bd7cf2e292d077d5a5723635a28be6b307f": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "485754a0d925ca28979b04aee08cfd9da30c081f",
+      "dim": 3072
+    },
+    "443ef23e74ae5f93c69ece53ed72f8dcce649b67": {
+      "doc_id": "commands/OPERATORS.md",
+      "sha1": "7a8cb4d4e65e5e2090dd2fc470f0e318f4e5d9bf",
+      "dim": 3072
+    },
+    "a90adc4839251d58e40f55e70f69dc29fbbfc92c": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "974959244638bc97fdcf9768d4afe2c658f09d9a",
+      "dim": 3072
+    },
+    "b27950946130d6dc286417eb0bb6bdf05a696914": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "7c4509831df379d8c59343c2bc16eb9ac36c6cbe",
+      "dim": 3072
+    },
+    "090b6659a44a39addd947e7ac856d7941fc83331": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "5ee7e3dc0ac753a7b9a1cd70e2c87725b7eb2648",
+      "dim": 3072
+    },
+    "95d036ce21b4f337d36a32dac3fa32bb308347d8": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "490d59354a3e900a5426848dd51297766c822d7e",
+      "dim": 3072
+    },
+    "02fb4dd9383baac643ee53af3debe48f27fa781b": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "b120da4f8b1e348b7a2b117d092c31a2503d814a",
+      "dim": 3072
+    },
+    "b79bc86bbdf1a7c7cdd9053b07ad4bc6e9582c87": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "8caa09d1e5f10bef8f3418035dfbfb4628dab6fd",
+      "dim": 3072
+    },
+    "cb7e979865f5782d4cf016eecac28cacc265a528": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "092a101865e27483921e132dfaf74727bd0e89b5",
+      "dim": 3072
+    },
+    "f1dc90f9a9c200c497622ca888850c3376741698": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "7c47130a3be8b58e7d170c4b96af4f63121164c9",
+      "dim": 3072
+    },
+    "ad37a9fd6fc8f2c01926501903e8638a9ebcc36b": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "fd147f6f6fe1ae979425c2ffcda86c82cebaf3fc",
+      "dim": 3072
+    },
+    "4f0c010eb25cc2d42edfc3ac6fba16d8d2761df3": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "110726a48fc9f54da75819aa1652ea8bd3b3e258",
+      "dim": 3072
+    },
+    "4c10e1f74cf850fd423d5c57934e66a348095a48": {
+      "doc_id": "commands/ORDER.md",
+      "sha1": "a4074fad73fa2469057cc9d8d26ddc1977e398bc",
+      "dim": 3072
+    },
+    "9df809f502806d9232aa90a84c7bef8d2d5cb3c3": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "60460cb6ce29237e1e913e82ea7432d67b153074",
+      "dim": 3072
+    },
+    "61485f9c42d5dfd971f079bcdad94744525fcaaa": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "3c951dfaee072f28ec36e4b861d5e4a0cf64ed93",
+      "dim": 3072
+    },
+    "65cddf6a55ff9585533c434c3c2539ca83966b6a": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "809c67ed7fb63574e46e3de7189464beee23f255",
+      "dim": 3072
+    },
+    "47bc12ee0b1814fa94226ad1cb9796d4a4597295": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "f21596112b7c56ef83dd36c4e207d53cef88aa45",
+      "dim": 3072
+    },
+    "f720e4c52d00a5bb14d843c736fb070bddb34705": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "bd7aac62c90ec678179cd62d1e4d88a065e1b2a1",
+      "dim": 3072
+    },
+    "e0e4e3a132a034b82eb772cc2ec3eeaecb9b09a2": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "90b886b604980f63d11651624ad73a206fe9d679",
+      "dim": 3072
+    },
+    "7ce189c58bf5b468187491caad0fed1d26598123": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "bc6a1a567b9e88a3e7be0613e72065fd463a2e41",
+      "dim": 3072
+    },
+    "884b70250f5fbedeccaa460a75d099e2216a322e": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "d657bfe5a810e240a21f752d88c447b3e7bb4a1d",
+      "dim": 3072
+    },
+    "dbbe2cd721d6cfd40e79b08eb620c8afe19f68b6": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "fa77e0981e3cef911cfec1e862a06cae0690d166",
+      "dim": 3072
+    },
+    "ae41958938ba472ffef0db15993231fb4292b04c": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "f4e65354a26fa8534f67f2d91de0fae2a05a5fb1",
+      "dim": 3072
+    },
+    "b57a7eda0288edef809f39a79250c90acb1a558c": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "34e6a5ce068829fd7d01235fa2e1f474d300dddc",
+      "dim": 3072
+    },
+    "07bcde50ef1f8faa6f71ace4bc04ef5e6fd5801e": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "7a428f2eb89d1bffdd0c4a99ce4c3f41ecd7db53",
+      "dim": 3072
+    },
+    "92a105b210e5b6d8f0dff7f6f4b26704990ab946": {
+      "doc_id": "commands/QUALIFY.md",
+      "sha1": "af709a5701c7312cd0e5c601e1bcc021f8748ef9",
+      "dim": 3072
+    },
+    "c51accef2ac08703d93d18ac35ed084d3eb37467": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "0571d9c31a7a76f4b5f1b87c4ac5962ed8db60c4",
+      "dim": 3072
+    },
+    "36bafcaa3c6cce3b094d9da4a966237b1a334b10": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "553d4d1eebd582c32e6e8490235630cd3d315a1d",
+      "dim": 3072
+    },
+    "3f67370f26ed2392af919d80df8c6b791ff007e8": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "60446cc9542b8e85249f443f7fcd9a9b33ca22ca",
+      "dim": 3072
+    },
+    "16f1556e8423135461424f8fa3abc39982bf5234": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "6c48cfdf63c3bff95362562762b171ad88e24351",
+      "dim": 3072
+    },
+    "38f51f41f07addd76be413fcc9a68356609646aa": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "6d4e1fcc3ad15f91f891d15850601580890aa4a7",
+      "dim": 3072
+    },
+    "c5e5e84550d3336c1d489d9858b8d3b28cede8f8": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "0c99df7d4eb64092f9881b65315fbf8d78ea1954",
+      "dim": 3072
+    },
+    "0e00019252e448f09fbf17a7fc764669391db9c9": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "e4a2188805b802902ea05f9fd68723e1855b69c1",
+      "dim": 3072
+    },
+    "da4340578edb8e2697064baa1c7c3f20e38e7fc6": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "31b53a13a4b940b79574fe3976e23e2e0230ac07",
+      "dim": 3072
+    },
+    "a5922a52703020adbf780ed9f9155a5618e01a86": {
+      "doc_id": "commands/SELECT.md",
+      "sha1": "d08f31951734e651d111f6089d890e72e4d8f026",
+      "dim": 3072
+    },
+    "ca5afad6c5e7e55bf142899819347bd038637fb5": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "a11c9b9d7ea541b296349666065e85286e7469e0",
+      "dim": 3072
+    },
+    "0663c1d442bbd72566c20099ee92323f42b98011": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "b276fac07f663f22d5b30d02501eabf231c8dcaa",
+      "dim": 3072
+    },
+    "1d33af13a13550babad1e077509ce223fbbadbb9": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "9abe01a01a16832d628c922edbc3f8ff33613a8d",
+      "dim": 3072
+    },
+    "372ddc952288a377f6abbcec13c28c29c7448265": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "007eddb21b1bbc9e175b1fa9235f76b274b2e9a2",
+      "dim": 3072
+    },
+    "21595bba88b614f793a34e7db823d88f78716c3d": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "3958d7b9d07e1926522d289966c934c93842ce4d",
+      "dim": 3072
+    },
+    "c56d0e43867e2692d32de299066df0d2ad204ade": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "b3aba6a5b95835512e851379b4cb651926d5de33",
+      "dim": 3072
+    },
+    "c82135459f0c695834193b5b5abce8a9301d287b": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "4865608185e0e21fc2be49dfc10580e4a7dbce1d",
+      "dim": 3072
+    },
+    "3275123644ab5aee090148158f2e087c546496d6": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "47b66ebbc08f7b285f7e781c8f8744fc041fbc34",
+      "dim": 3072
+    },
+    "e1045aebcacf4aa76fb226836a692867a101c73c": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "2b6930591bdc69277430f9eacde242e839c96487",
+      "dim": 3072
+    },
+    "27a53cf8071cc45be22e6b5f318b5b271e444836": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "11d5fac65ea9d7ce9035d32466c8a866df1b29c5",
+      "dim": 3072
+    },
+    "534ff1ea156048220e6aa466cfde0c80bd7ce9d1": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "bc890c7f1bb933f881c0ab4b51a967793c224846",
+      "dim": 3072
+    },
+    "ccb24cba161a856d98e026f5b1562619a0894844": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "2f04d3a59daf198ae4510e8ebfb7b6ee4239e3e6",
+      "dim": 3072
+    },
+    "88280a06e9f3640f025eeefcbf9e90a0e67f8d77": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "aeafdd59358e4d4baa2a9a8ce249860212fe703c",
+      "dim": 3072
+    },
+    "653822cf23026cc50d93f558e8aa5b974dadcfde": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "b40029f581fa19fce46809965b3339e2d35aa804",
+      "dim": 3072
+    },
+    "b85639dc4f4f62fedabb6076310a5a656b661c6d": {
+      "doc_id": "datatypes/Semi-Structured Data Types.md",
+      "sha1": "a13e08ffa3d609733bbabd9bcdc37d08fd02bf88",
+      "dim": 3072
+    },
+    "712f36ae18e5b71879a5839680bdda7381a891d8": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "47feb343b9c8488704746e4da8c9f86dc290275f",
+      "dim": 3072
+    },
+    "af6efe33de35b41b4cde77c0bc8ee9748fea11ef": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "351ad0b460023007587406eb6f8307cfec5a3b4e",
+      "dim": 3072
+    },
+    "dd594cf08d767a6e5c58a6382cb55bdc834c8bdc": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "fbc8e827db45580ccc2a3ed37e48b0ee45aa9e31",
+      "dim": 3072
+    },
+    "538f6e079db2f9b4018a36f3732fff9f6415f124": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "b85c09bb427253bc97b01630a3f69111a4185b79",
+      "dim": 3072
+    },
+    "a0a8e26350f7bfd113ba23b5523e7de3a5c3f136": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "df7def2564b5bf29d0f213b1ba5a3a4afe296273",
+      "dim": 3072
+    },
+    "6fc52978e43ed170bfbbe903775c29c88912cae0": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "26ad13a83c18987e7bb865c2aa0448d9ee09feeb",
+      "dim": 3072
+    },
+    "85465f50a038c86d2296521f823234a21b638bf0": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "17fa30c1d332b4d989d86aa8bbd0e5947dab2a98",
+      "dim": 3072
+    },
+    "2c247a248aa0e13a7ea8c084234c3affebd57422": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "ed5ad1c2e08225b64920c690f2999d232e021638",
+      "dim": 3072
+    },
+    "40a9045f749b6e50c7621b92603c119b4367bb5f": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "ebea665182e92af30349cbde267f7979cdf4baa8",
+      "dim": 3072
+    },
+    "2b53fc4c102f46c0e40f3104a0ec125df1c0d214": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "15d4a0b76ec6040a855f880a593477a6a4232533",
+      "dim": 3072
+    },
+    "61500187899c4007d881e1316e4b093d7cc056bb": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "c9db35a6ec3f2d8dadf75a51cfb9d525dc680211",
+      "dim": 3072
+    },
+    "22845be6fb2b997c608c1e2b749a87b780170d7b": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "25519ac4c9f145d6541b2b40539025836a1625c1",
+      "dim": 3072
+    },
+    "e7f0ad3db11773783daf71a929690b346ee9f36c": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "0c6835c2c79d9db546b61be4c90b36aff75e520e",
+      "dim": 3072
+    },
+    "897d1abab95b3621421fec6e6063fb2da36a7389": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "6a2a52eb2f4e44f1ac23a989f48011340b325df5",
+      "dim": 3072
+    },
+    "2cb2695dec7c56480ac718898d46941af1f46f7e": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "34efc5eff94ac96deeecca41339bcf5f434603a8",
+      "dim": 3072
+    },
+    "f4a02e7d07941c9e7d88720264b9425a90825e0f": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "0ca00e9abe5464a2a13a159f0b835086993fffcc",
+      "dim": 3072
+    },
+    "908cb91d8a94b77dab50070036b7bd850de4790e": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "74979ff73e250cf62c3d5d215ee46c686e63ff76",
+      "dim": 3072
+    },
+    "c38e676cc52484327814d3c0feb21ab19d036548": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "3863a0b21f5376b69108defdd7bc781257250646",
+      "dim": 3072
+    },
+    "f107eb8f6fa5e372b0d04d8656e5e4dc9e2de35b": {
+      "doc_id": "commands/SENTENCES.md",
+      "sha1": "a806dc300d28cb3e6381a491f4f1b7db495ce5e2",
+      "dim": 3072
+    },
+    "f6af73517631bfd521388653244ec7bd3cb7007b": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "208d7ce4865bbce69f957bfca322b41121a5c7a7",
+      "dim": 3072
+    },
+    "9954f8cca78311d3c1dad2a589b55f9069bf8988": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "126a38ee7112fcb79d0f21698b3cba7950647ec2",
+      "dim": 3072
+    },
+    "956d0050f58e9d08abab2e5fb16f2556f783a13c": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "d51ff9c2419e355355d62e0d0bac043cc8f451c5",
+      "dim": 3072
+    },
+    "8babb7bbcf19c736204a8ff35a82fbc92d75b26e": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "c34a2f1c88a1f93a6236ba24fe0e0c062f9de84d",
+      "dim": 3072
+    },
+    "cc3708212432e93c3e6a4fb1f60d75cc90ac7b9d": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "75a29fb03d0df56cf0be9b2a2fdbd2fa5aae84da",
+      "dim": 3072
+    },
+    "595d860e0db4537d20d0a87ab671d91a797caa21": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "0040b22d3eb6bd5c9a4e4a94e4a9a81a7d872b5f",
+      "dim": 3072
+    },
+    "ecbd803d82628499515045b2e4bcd21c8347af7f": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "dd453e19dea36c0aee2201118007e72993f2d747",
+      "dim": 3072
+    },
+    "a15217bca4fb74d877845920c1c7c57c89b30ef7": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "9849ab3a34089a7a47ceddf271cb3c44c47ab5bc",
+      "dim": 3072
+    },
+    "e65115404538f0e0c10d4a2066d5f5e23afd1f53": {
+      "doc_id": "datatypes/String and Binary Formats.md",
+      "sha1": "2b35a050b4f4c7af23b061cdba9ea9e28a63dbf9",
+      "dim": 3072
+    }
+  }
+}

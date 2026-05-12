@@ -1,0 +1,19 @@
+{
+  "input": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/scripts_input/vEmployee.sql",
+  "output": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/final/vEmployee_databricks.sql",
+  "not_translated": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/final/vEmployee/not_translated.sql",
+  "parts_total": 3,
+  "translate_parts": 1,
+  "dont_translate_parts": 2,
+  "ok_parts": 1,
+  "fallback_parts": 0,
+  "stage_paths": {
+    "splitter": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/splitter/vEmployee",
+    "detector": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/detector/vEmployee",
+    "retrieve": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/retrieve/vEmployee",
+    "translator_pass1": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/translator_pass1/vEmployee",
+    "validator": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/validator/vEmployee",
+    "translator_pass2": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/translator_pass2/vEmployee"
+  },
+  "splitter_path": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/splitter/vEmployee"
+}

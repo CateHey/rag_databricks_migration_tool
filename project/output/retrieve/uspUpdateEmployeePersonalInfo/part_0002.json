@@ -1,0 +1,90 @@
+{
+  "chunks": [
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "Using spark.sql() for data operations > Example: Multiple operations",
+      "chunk_id": "a99c42c0d54191581b60caf576c383140d357598",
+      "score": 0.5227,
+      "cosine": 0.7468,
+      "keyword_overlap": 0.0,
+      "citation": "Databricks Python UDF Reference > Using spark.sql() for data operations > Example: Multiple operations"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "Using spark.sql() for data operations > Example: Update with error handling",
+      "chunk_id": "55f92a7bc3566370a88b8e5c7766d64aea5141c2",
+      "score": 0.5192,
+      "cosine": 0.7222,
+      "keyword_overlap": 0.0455,
+      "citation": "Databricks Python UDF Reference > Using spark.sql() for data operations > Example: Update with error handling"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "CREATE FUNCTION > Simple example",
+      "chunk_id": "f22d36454568ebe0b44f73c28b253bee8a5f0aa6",
+      "score": 0.5039,
+      "cosine": 0.7085,
+      "keyword_overlap": 0.0263,
+      "citation": "Databricks Python UDF Reference > CREATE FUNCTION > Simple example"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "Using spark.sql() for data operations > Example: Query and return a result",
+      "chunk_id": "49d57aeddae6fe9b1d3148e4b8de648159c241e2",
+      "score": 0.5002,
+      "cosine": 0.7146,
+      "keyword_overlap": 0.0,
+      "citation": "Databricks Python UDF Reference > Using spark.sql() for data operations > Example: Query and return a result"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "CREATE FUNCTION > Calling a Python UDF",
+      "chunk_id": "5235a74c69ba1879a9e3031300b5e5c2c1eabcdd",
+      "score": 0.4984,
+      "cosine": 0.7007,
+      "keyword_overlap": 0.0263,
+      "citation": "Databricks Python UDF Reference > CREATE FUNCTION > Calling a Python UDF"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "TEMPORARY functions",
+      "chunk_id": "4825b9d55fb9c82380fabe38e172ad7fc9e3343f",
+      "score": 0.4923,
+      "cosine": 0.7032,
+      "keyword_overlap": 0.0,
+      "citation": "Databricks Python UDF Reference > TEMPORARY functions"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "CREATE FUNCTION > Syntax",
+      "chunk_id": "1bb8bddbed335e0e8d33dc76de60844017e9e77a",
+      "score": 0.4904,
+      "cosine": 0.689,
+      "keyword_overlap": 0.027,
+      "citation": "Databricks Python UDF Reference > CREATE FUNCTION > Syntax"
+    },
+    {
+      "doc_id": "commands/SENTENCES.md",
+      "page_title": "DML Statements",
+      "heading_path": "Examples",
+      "chunk_id": "c38e676cc52484327814d3c0feb21ab19d036548",
+      "score": 0.4826,
+      "cosine": 0.6894,
+      "keyword_overlap": 0.0,
+      "citation": "DML Statements > Examples"
+    }
+  ],
+  "retrieval_weak": false,
+  "stats": {
+    "candidates": 233,
+    "after_dedupe": 8,
+    "threshold": 0.25
+  }
+}

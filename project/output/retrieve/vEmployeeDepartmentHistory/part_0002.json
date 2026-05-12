@@ -1,0 +1,90 @@
+{
+  "chunks": [
+    {
+      "doc_id": "commands/JOIN.md",
+      "page_title": "JOIN",
+      "heading_path": "Join types and semantics > LATERAL JOIN",
+      "chunk_id": "178f4dc2573cd6098c8d55a1cda344bc4a12b5f4",
+      "score": 0.5319,
+      "cosine": 0.748,
+      "keyword_overlap": 0.0278,
+      "citation": "JOIN > Join types and semantics > LATERAL JOIN"
+    },
+    {
+      "doc_id": "commands/JOIN.md",
+      "page_title": "JOIN",
+      "heading_path": "Examples",
+      "chunk_id": "cc700121d04c8c029a1a19874454801cc3b2e50e",
+      "score": 0.5231,
+      "cosine": 0.7344,
+      "keyword_overlap": 0.0303,
+      "citation": "JOIN > Examples"
+    },
+    {
+      "doc_id": "commands/JOIN.md",
+      "page_title": "JOIN",
+      "heading_path": "Notes",
+      "chunk_id": "7591ccd84d0b63159735d69943bdb8f68761c888",
+      "score": 0.5218,
+      "cosine": 0.7325,
+      "keyword_overlap": 0.0303,
+      "citation": "JOIN > Notes"
+    },
+    {
+      "doc_id": "commands/SELECT.md",
+      "page_title": "SELECT",
+      "heading_path": "Notes",
+      "chunk_id": "0e00019252e448f09fbf17a7fc764669391db9c9",
+      "score": 0.5213,
+      "cosine": 0.7318,
+      "keyword_overlap": 0.0303,
+      "citation": "SELECT > Notes"
+    },
+    {
+      "doc_id": "commands/OPERATORS.md",
+      "page_title": "Operators",
+      "heading_path": "Examples",
+      "chunk_id": "45e28bd7cf2e292d077d5a5723635a28be6b307f",
+      "score": 0.5188,
+      "cosine": 0.7411,
+      "keyword_overlap": 0.0,
+      "citation": "Operators > Examples"
+    },
+    {
+      "doc_id": "commands/SELECT.md",
+      "page_title": "SELECT",
+      "heading_path": "Examples",
+      "chunk_id": "da4340578edb8e2697064baa1c7c3f20e38e7fc6",
+      "score": 0.5106,
+      "cosine": 0.7164,
+      "keyword_overlap": 0.0303,
+      "citation": "SELECT > Examples"
+    },
+    {
+      "doc_id": "commands/JOIN.md",
+      "page_title": "JOIN",
+      "heading_path": "Join types and semantics > LEFT SEMI JOIN",
+      "chunk_id": "43b98df9591fb5ccd2b854d0c54ae9005bf11aea",
+      "score": 0.5017,
+      "cosine": 0.7051,
+      "keyword_overlap": 0.027,
+      "citation": "JOIN > Join types and semantics > LEFT SEMI JOIN"
+    },
+    {
+      "doc_id": "commands/JOIN.md",
+      "page_title": "JOIN",
+      "heading_path": "Join types and semantics > CROSS JOIN",
+      "chunk_id": "cccc582e9273f74c6edc1e671b267bed56644860",
+      "score": 0.4938,
+      "cosine": 0.6935,
+      "keyword_overlap": 0.0278,
+      "citation": "JOIN > Join types and semantics > CROSS JOIN"
+    }
+  ],
+  "retrieval_weak": false,
+  "stats": {
+    "candidates": 233,
+    "after_dedupe": 8,
+    "threshold": 0.25
+  }
+}

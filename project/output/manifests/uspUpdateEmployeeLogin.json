@@ -1,0 +1,19 @@
+{
+  "input": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/scripts_input/uspUpdateEmployeeLogin.sql",
+  "output": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/final/uspUpdateEmployeeLogin_databricks.sql",
+  "not_translated": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/final/uspUpdateEmployeeLogin/not_translated.sql",
+  "parts_total": 9,
+  "translate_parts": 1,
+  "dont_translate_parts": 8,
+  "ok_parts": 1,
+  "fallback_parts": 0,
+  "stage_paths": {
+    "splitter": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/splitter/uspUpdateEmployeeLogin",
+    "detector": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/detector/uspUpdateEmployeeLogin",
+    "retrieve": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/retrieve/uspUpdateEmployeeLogin",
+    "translator_pass1": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/translator_pass1/uspUpdateEmployeeLogin",
+    "validator": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/validator/uspUpdateEmployeeLogin",
+    "translator_pass2": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/translator_pass2/uspUpdateEmployeeLogin"
+  },
+  "splitter_path": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/splitter/uspUpdateEmployeeLogin"
+}

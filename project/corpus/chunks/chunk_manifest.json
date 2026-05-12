@@ -1,0 +1,84 @@
+{
+  "source_docs": {
+    "commands/AGGREGATE.md": {
+      "mtime": 1778581567.5581238,
+      "total_chunks": 12,
+      "sha1_of_body": "ea99ab52a2bf7c5f0486de8d49f4b7727b7502db"
+    },
+    "commands/GROUP.md": {
+      "mtime": 1778581483.0818136,
+      "total_chunks": 12,
+      "sha1_of_body": "3ccf7bb3ade87b30544da2c330db5838eec01ad4"
+    },
+    "commands/JOIN.md": {
+      "mtime": 1778581452.5433354,
+      "total_chunks": 18,
+      "sha1_of_body": "345a75f68bbd60427e39e32b63cbb639a5af57be"
+    },
+    "commands/OPERATORS.md": {
+      "mtime": 1778581597.168048,
+      "total_chunks": 18,
+      "sha1_of_body": "a5c6bd82cf79975203e776c66f3c02c40bfe9d8b"
+    },
+    "commands/ORDER.md": {
+      "mtime": 1778581505.2925715,
+      "total_chunks": 11,
+      "sha1_of_body": "2d4d03d7e8a36c3898a38ea591fd0749e109063b"
+    },
+    "commands/QUALIFY.md": {
+      "mtime": 1778581531.2452445,
+      "total_chunks": 13,
+      "sha1_of_body": "3e3243ca9df64219fd8b0900cfa0da8b4c0e0893"
+    },
+    "commands/SELECT.md": {
+      "mtime": 1778581425.2747588,
+      "total_chunks": 9,
+      "sha1_of_body": "c8d11a03d0e28624e2b696c715865ee8f4c934c6"
+    },
+    "commands/SENTENCES.md": {
+      "mtime": 1778581634.3952687,
+      "total_chunks": 19,
+      "sha1_of_body": "e39b78f4397bc02a3d88a6df8452c65eb14199ad"
+    },
+    "datatypes/Data Type Conversion.md": {
+      "mtime": 1778581506.6491773,
+      "total_chunks": 9,
+      "sha1_of_body": "63c4dc3998564867442c922d0aeba87f12fa6ce3"
+    },
+    "datatypes/Date and Time Data Types.md": {
+      "mtime": 1778581475.8194387,
+      "total_chunks": 13,
+      "sha1_of_body": "0989799f6f58e5845c6ad8fa3712b8f84793bfb7"
+    },
+    "datatypes/Logical Data Types.md": {
+      "mtime": 1778581486.3473718,
+      "total_chunks": 7,
+      "sha1_of_body": "c2a236f6ca8dbd97793ec2b7d8831ef0f426725e"
+    },
+    "datatypes/Numeric Data Types.md": {
+      "mtime": 1778581438.7068903,
+      "total_chunks": 17,
+      "sha1_of_body": "49dd7afda497de98eda0c537ae803e1f5778724e"
+    },
+    "datatypes/Semi-Structured Data Types.md": {
+      "mtime": 1778581527.2044551,
+      "total_chunks": 15,
+      "sha1_of_body": "7b09996158119bce673966ad35ece339709462ad"
+    },
+    "datatypes/String and Binary Formats.md": {
+      "mtime": 1778581454.3703322,
+      "total_chunks": 9,
+      "sha1_of_body": "cc706eb8db99741044302d05feeed4f0c2258f69"
+    },
+    "scripting/Databricks Python UDF Reference.md": {
+      "mtime": 1778581583.7542744,
+      "total_chunks": 18,
+      "sha1_of_body": "d692fd8217fcbb021e483b690e016435a40ee4ba"
+    },
+    "scripting/Databricks SQL Scripting Reference.md": {
+      "mtime": 1778581548.2045743,
+      "total_chunks": 35,
+      "sha1_of_body": "6a398eb059cfe3418b134f24c4ae4a71a218fb7f"
+    }
+  }
+}

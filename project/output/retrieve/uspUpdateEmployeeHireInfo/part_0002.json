@@ -1,0 +1,90 @@
+{
+  "chunks": [
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "Using spark.sql() for data operations > Example: Update with error handling",
+      "chunk_id": "55f92a7bc3566370a88b8e5c7766d64aea5141c2",
+      "score": 0.5186,
+      "cosine": 0.7283,
+      "keyword_overlap": 0.0294,
+      "citation": "Databricks Python UDF Reference > Using spark.sql() for data operations > Example: Update with error handling"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "Using spark.sql() for data operations > Example: Multiple operations",
+      "chunk_id": "a99c42c0d54191581b60caf576c383140d357598",
+      "score": 0.5169,
+      "cosine": 0.7384,
+      "keyword_overlap": 0.0,
+      "citation": "Databricks Python UDF Reference > Using spark.sql() for data operations > Example: Multiple operations"
+    },
+    {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "page_title": "Databricks SQL Scripting Reference",
+      "heading_path": "Exception handling > Example",
+      "chunk_id": "4e8c540213052378093b96fdde1ced92ddf9a45b",
+      "score": 0.5139,
+      "cosine": 0.7341,
+      "keyword_overlap": 0.0,
+      "citation": "Databricks SQL Scripting Reference > Exception handling > Example"
+    },
+    {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "page_title": "Databricks SQL Scripting Reference",
+      "heading_path": "Variable declaration and assignment > Example",
+      "chunk_id": "be89e2511d72406437a4afd15036d93296b4b0fd",
+      "score": 0.5125,
+      "cosine": 0.7321,
+      "keyword_overlap": 0.0,
+      "citation": "Databricks SQL Scripting Reference > Variable declaration and assignment > Example"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "CREATE FUNCTION > Simple example",
+      "chunk_id": "f22d36454568ebe0b44f73c28b253bee8a5f0aa6",
+      "score": 0.5022,
+      "cosine": 0.7105,
+      "keyword_overlap": 0.0161,
+      "citation": "Databricks Python UDF Reference > CREATE FUNCTION > Simple example"
+    },
+    {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "page_title": "Databricks SQL Scripting Reference",
+      "heading_path": "CREATE PROCEDURE > Example",
+      "chunk_id": "d89eccd28fcfc60b767dd740a78175e5dc96a08f",
+      "score": 0.4931,
+      "cosine": 0.6901,
+      "keyword_overlap": 0.0333,
+      "citation": "Databricks SQL Scripting Reference > CREATE PROCEDURE > Example"
+    },
+    {
+      "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+      "page_title": "Databricks SQL Scripting Reference",
+      "heading_path": "CREATE PROCEDURE > Syntax",
+      "chunk_id": "df1583db8d3da52fc7cf30c18fb66b09b56328c1",
+      "score": 0.4922,
+      "cosine": 0.6889,
+      "keyword_overlap": 0.0333,
+      "citation": "Databricks SQL Scripting Reference > CREATE PROCEDURE > Syntax"
+    },
+    {
+      "doc_id": "scripting/Databricks Python UDF Reference.md",
+      "page_title": "Databricks Python UDF Reference",
+      "heading_path": "CREATE FUNCTION > Syntax",
+      "chunk_id": "1bb8bddbed335e0e8d33dc76de60844017e9e77a",
+      "score": 0.4901,
+      "cosine": 0.6932,
+      "keyword_overlap": 0.0164,
+      "citation": "Databricks Python UDF Reference > CREATE FUNCTION > Syntax"
+    }
+  ],
+  "retrieval_weak": false,
+  "stats": {
+    "candidates": 233,
+    "after_dedupe": 8,
+    "threshold": 0.25
+  }
+}

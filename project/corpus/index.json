@@ -1,0 +1,146 @@
+[
+  {
+    "doc_id": "commands/AGGREGATE.md",
+    "page_title": "Aggregate Functions",
+    "topic": "commands",
+    "section_path": "SQL Functions > Aggregate Functions",
+    "tags": ["aggregate", "count", "sum", "avg", "min", "max", "stddev", "variance", "percentile", "collect_list", "collect_set", "array_agg", "mode", "approx_count_distinct"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-functions-builtin.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "commands/GROUP.md",
+    "page_title": "GROUP BY",
+    "topic": "commands",
+    "section_path": "SQL Command Reference > GROUP BY",
+    "tags": ["group_by", "aggregates", "having", "cube", "grouping_sets", "rollup", "filter", "group_by_all"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-syntax-qry-select-groupby.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "commands/JOIN.md",
+    "page_title": "JOIN",
+    "topic": "commands",
+    "section_path": "SQL Command Reference > JOIN",
+    "tags": ["join", "inner", "left", "right", "full", "outer", "cross", "semi", "anti", "natural", "lateral", "using"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-syntax-qry-select-join.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "commands/OPERATORS.md",
+    "page_title": "Query Operators",
+    "topic": "commands",
+    "section_path": "SQL Reference > Operators",
+    "tags": ["union", "intersect", "except", "minus", "exists", "in", "any", "all", "between", "like", "rlike", "operators"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-syntax-qry-select-setops.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "commands/ORDER.md",
+    "page_title": "ORDER BY",
+    "topic": "commands",
+    "section_path": "SQL Command Reference > ORDER BY",
+    "tags": ["order_by", "sort", "asc", "desc", "nulls_first", "nulls_last", "limit", "offset"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-syntax-qry-select-orderby.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "commands/QUALIFY.md",
+    "page_title": "QUALIFY",
+    "topic": "commands",
+    "section_path": "SQL Command Reference > QUALIFY",
+    "tags": ["qualify", "window", "row_number", "rank", "dense_rank", "filter", "dedup"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-syntax-qry-select-qualify.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "commands/SELECT.md",
+    "page_title": "SELECT",
+    "topic": "commands",
+    "section_path": "SQL Command Reference > SELECT",
+    "tags": ["select", "all", "distinct", "limit", "except", "projection", "qualify", "lateral_alias"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-syntax-qry-select.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "commands/SENTENCES.md",
+    "page_title": "DML Statements",
+    "topic": "commands",
+    "section_path": "SQL Command Reference > DML",
+    "tags": ["insert", "update", "delete", "merge", "cte", "with", "dml", "explain"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/index.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "datatypes/Data Type Conversion.md",
+    "page_title": "Data Type Conversion",
+    "topic": "datatypes",
+    "section_path": "SQL Data Types > Conversion",
+    "tags": ["cast", "try_cast", "convert", "implicit", "explicit", "coercion", "type_conversion"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/functions/cast.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "datatypes/Date and Time Data Types.md",
+    "page_title": "Date and Time Data Types",
+    "topic": "datatypes",
+    "section_path": "SQL Data Types > Date and Time",
+    "tags": ["date", "timestamp", "timestamp_ntz", "datetime", "interval", "current_timestamp", "getdate"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-datatypes.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "datatypes/Logical Data Types.md",
+    "page_title": "Logical Data Types",
+    "topic": "datatypes",
+    "section_path": "SQL Data Types > Logical",
+    "tags": ["boolean", "bit", "true", "false", "logical"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-datatypes.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "datatypes/Numeric Data Types.md",
+    "page_title": "Numeric Data Types",
+    "topic": "datatypes",
+    "section_path": "SQL Data Types > Numeric",
+    "tags": ["tinyint", "smallint", "int", "bigint", "float", "double", "decimal", "numeric", "money"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-datatypes.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "datatypes/Semi-Structured Data Types.md",
+    "page_title": "Semi-Structured Data Types",
+    "topic": "datatypes",
+    "section_path": "SQL Data Types > Semi-Structured",
+    "tags": ["array", "map", "struct", "variant", "json", "semi_structured", "complex"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-datatypes.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "datatypes/String and Binary Formats.md",
+    "page_title": "String and Binary Data Types",
+    "topic": "datatypes",
+    "section_path": "SQL Data Types > String and Binary",
+    "tags": ["string", "varchar", "nvarchar", "char", "binary", "varbinary", "text", "collation"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-datatypes.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "scripting/Databricks SQL Scripting Reference.md",
+    "page_title": "Databricks SQL Scripting Reference",
+    "topic": "scripting",
+    "section_path": "Databricks SQL > Scripting Reference",
+    "tags": ["procedure", "create_procedure", "declare", "set", "begin", "end", "if", "case", "while", "for", "loop", "iterate", "leave", "exception", "return", "variable", "cursor", "compound", "scripting"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-syntax-ddl-create-procedure.html",
+    "version": "2026-05-12"
+  },
+  {
+    "doc_id": "scripting/Databricks Python UDF Reference.md",
+    "page_title": "Databricks Python UDF Reference",
+    "topic": "scripting",
+    "section_path": "Databricks SQL > Python UDFs",
+    "tags": ["python", "udf", "create_function", "language_python", "returns", "dollar_quote", "spark_sql", "function"],
+    "url": "https://docs.databricks.com/en/sql/language-manual/sql-ref-syntax-ddl-create-sql-function.html",
+    "version": "2026-05-12"
+  }
+]

@@ -1,0 +1,16 @@
+.env
+*.env
+config.local.json
+.streamlit/secrets.toml
+project/logs/
+__pycache__/
+
+# Legacy root-level directories (old repo structure)
+/corpus/
+/output/
+/logs/
+/scripts_input/
+/settings.json
+
+# Old Snowflake outputs
+*_snowflake.sql

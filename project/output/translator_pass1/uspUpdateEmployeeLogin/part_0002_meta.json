@@ -1,0 +1,18 @@
+{
+  "citations": [
+    "Databricks Python UDF Reference > Using spark.sql() for data operations > Example: Multiple operations",
+    "Databricks Python UDF Reference > Using spark.sql() for data operations > Example: Update with error handling",
+    "Databricks Python UDF Reference > CREATE FUNCTION > Simple example",
+    "Databricks Python UDF Reference > Using spark.sql() for data operations > Example: Query and return a result",
+    "Databricks Python UDF Reference > CREATE FUNCTION > Calling a Python UDF",
+    "Databricks Python UDF Reference > TEMPORARY functions",
+    "Databricks Python UDF Reference > CREATE FUNCTION > Syntax",
+    "DML Statements > Examples"
+  ],
+  "todos": [],
+  "notes": [
+    "conservative",
+    "phase4-pass1"
+  ],
+  "retrieval_weak": false
+}

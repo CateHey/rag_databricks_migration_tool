@@ -1,0 +1,9 @@
+{
+  "root_folder_path": "C:/Users/lucer/Git hub/ai_database_migration_tool/scripts_input",
+  "api_key": "",
+  "azure_endpoint": "https://finops-orchestrator.openai.azure.com/",
+  "embedding_deployment" : "text-embedding-3-large",
+  "chat_deployment": "gpt-4o",
+  "target_procedure_style": "sql"
+}
+

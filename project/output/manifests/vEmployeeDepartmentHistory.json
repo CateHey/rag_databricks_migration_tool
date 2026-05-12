@@ -1,0 +1,19 @@
+{
+  "input": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/scripts_input/vEmployeeDepartmentHistory.sql",
+  "output": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/final/vEmployeeDepartmentHistory_databricks.sql",
+  "not_translated": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/final/vEmployeeDepartmentHistory/not_translated.sql",
+  "parts_total": 3,
+  "translate_parts": 1,
+  "dont_translate_parts": 2,
+  "ok_parts": 1,
+  "fallback_parts": 0,
+  "stage_paths": {
+    "splitter": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/splitter/vEmployeeDepartmentHistory",
+    "detector": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/detector/vEmployeeDepartmentHistory",
+    "retrieve": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/retrieve/vEmployeeDepartmentHistory",
+    "translator_pass1": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/translator_pass1/vEmployeeDepartmentHistory",
+    "validator": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/validator/vEmployeeDepartmentHistory",
+    "translator_pass2": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/translator_pass2/vEmployeeDepartmentHistory"
+  },
+  "splitter_path": "C:/Users/lucer/Downloads/Git hub/ai_database_migration_tool/project/output/splitter/vEmployeeDepartmentHistory"
+}
